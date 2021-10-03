@@ -1,4 +1,4 @@
-## 👨‍👩‍👦‍👦 [DP](https://github.com/DP-BE/DP-BE/wiki) 
+## 💻 [DP](https://github.com/DP-BE/DP-BE/wiki) 
 
 ## 📝 Ground Rule 
 
