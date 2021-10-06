@@ -21,3 +21,4 @@
 ## 🙆🏻‍♂️ Plan 
 
 ## 💡 Trouble Shooting
+[Trouble Shooting](Trouble_Shooting)
